@@ -1,0 +1,12 @@
+SELECT AVG(Fiyat)
+FROM URUNLER;
+
+
+
+
+
+
+
+
+
+
